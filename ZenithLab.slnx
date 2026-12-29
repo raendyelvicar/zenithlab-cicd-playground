@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ZenithLab.Api.Tests/ZenithLab.Api.Tests.csproj" />
+  <Project Path="ZenithLab.Api/ZenithLab.Api.csproj" />
+</Solution>

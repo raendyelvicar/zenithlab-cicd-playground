@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "IIIAwuJHvgs=",
+  "success": true,
+  "projectFilePath": "/Users/whm/Documents/My Project/zenithlab-cicd-playground/ZenithLab.Api/ZenithLab.Api.csproj",
+  "expectedPackageFiles": [
+    "/Users/whm/.nuget/packages/microsoft.aspnetcore.openapi/10.0.13/microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
+    "/Users/whm/.nuget/packages/microsoft.openapi/2.12.2/microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
