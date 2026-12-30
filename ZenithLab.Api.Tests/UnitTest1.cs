@@ -1,10 +1,9 @@
-﻿namespace ZenithLab.Api.Tests;
-
-public class UnitTest1
+﻿using Xunit;
+public class CalculatorTests
 {
     [Fact]
-    public void Test1()
+    public void AddsTwoIntegers()
     {
-
+        Assert.Equal(5, Calculator.Add(2, 3));
     }
 }
