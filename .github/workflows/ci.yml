@@ -52,6 +52,11 @@ jobs:
           dotnet publish ZenithLab.Api/ZenithLab.Api.csproj
           -c Release --no-build -o publish
 
+      - name: Build Docker image
+        run: >-
+          docker build --build-arg REVISION=${{ github.sha }}
+          -t zenithlab-api:${{ github.sha }} .
+
       - name: Upload published application
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@v7
